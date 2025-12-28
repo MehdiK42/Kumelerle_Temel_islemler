@@ -1,0 +1,23 @@
+{
+    "birlesim": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        "ABRA"
+    ],
+    "birlesim_sure": 0.0,
+    "kesisim": [
+        3,
+        4,
+        "ABRA"
+    ],
+    "kesisim_sure": 0.0,
+    "fark": [
+        5,
+        6
+    ],
+    "fark_sure": 0.0
+}
